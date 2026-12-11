@@ -1,0 +1,32 @@
+{
+  "date_utc": "2026-12-11T01:28:37.011034+00:00",
+  "recipient": "allan",
+  "leads": [
+    {
+      "entreprise": "GI GROUP",
+      "siren": "311305650",
+      "naf": "78.20Z",
+      "effectif": "32",
+      "declencheur": "Gestionnaire adv export (H/F)",
+      "date_offre": "2026-12-10T14:33:46.023Z",
+      "lieu": "77 - MITRY MORY",
+      "url_offre": "https://candidat.francetravail.fr/offres/recherche/detail/217MRCL",
+      "contact_probable": "NICOLA DELL'EDERA",
+      "linkedin_search_url": "https://www.google.com/search?q=%22NICOLA%20DELL%27EDERA%22%20%22GI%20GROUP%22%20site%3Alinkedin.com/in",
+      "note_prospection": "Bonjour NICOLA,\n\nJ'ai vu que GI GROUP recrute actuellement sur un poste lie a l'export (Gestionnaire adv export (H/F)) — signe que votre developpement a l'international s'accelere.\n\nMio aide les PME francaises a structurer cette phase (conformite, volet commercial, suivi), pour eviter que ce genre de recrutement absorbe tout le temps de l'equipe. Ouvert a un echange de 15 minutes cette semaine ?\n\n[Ton prenom]"
+    },
+    {
+      "entreprise": "Avenue des Talents",
+      "siren": "795065275",
+      "naf": "78.10Z",
+      "effectif": "02",
+      "declencheur": "Assistant ADV France et Export (H/F)",
+      "date_offre": "2026-12-10T03:31:22.451Z",
+      "lieu": "42 - Saint-Étienne",
+      "url_offre": "https://candidat.francetravail.fr/offres/recherche/detail/9649686",
+      "contact_probable": "dirigeant non identifie",
+      "linkedin_search_url": "https://www.google.com/search?q=%22Avenue%20des%20Talents%22%20export%20site%3Alinkedin.com/in",
+      "note_prospection": "Bonjour ,\n\nJ'ai vu que Avenue des Talents recrute actuellement sur un poste lie a l'export (Assistant ADV France et Export (H/F)) — signe que votre developpement a l'international s'accelere.\n\nMio aide les PME francaises a structurer cette phase (conformite, volet commercial, suivi), pour eviter que ce genre de recrutement absorbe tout le temps de l'equipe. Ouvert a un echange de 15 minutes cette semaine ?\n\n[Ton prenom]"
+    }
+  ]
+}
