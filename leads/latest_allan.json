@@ -1,45 +1,5 @@
 {
-  "date_utc": "2026-12-30T16:02:06.119647+00:00",
+  "date_utc": "2026-12-31T16:18:43.415900+00:00",
   "recipient": "allan",
-  "leads": [
-    {
-      "entreprise": "R.T.I. RECRUTEMENT ET TRAVAIL EN INTERIM",
-      "siren": "502956378",
-      "naf": "78.20Z",
-      "effectif": "03",
-      "declencheur": "Gestionnaire ADV Export bilingue H/F (H/F)",
-      "date_offre": "2026-12-30T12:13:30.278Z",
-      "lieu": "92 - ANTONY",
-      "url_offre": "https://candidat.francetravail.fr/offres/recherche/detail/218BZGN",
-      "contact_probable": "CHRISTIAN DA CONCEICAO FERREIRA",
-      "linkedin_search_url": "https://www.google.com/search?q=%22CHRISTIAN%20DA%20CONCEICAO%20FERREIRA%22%20%22R.T.I.%20RECRUTEMENT%20ET%20TRAVAIL%20EN%20INTERIM%22%20site%3Alinkedin.com/in",
-      "note_prospection": "Bonjour CHRISTIAN,\n\nJ'ai vu que R.T.I. RECRUTEMENT ET TRAVAIL EN INTERIM recrute actuellement sur un poste lie a l'export (Gestionnaire ADV Export bilingue H/F (H/F)) — signe que votre developpement a l'international s'accelere.\n\nMio aide les PME francaises a structurer cette phase (conformite, volet commercial, suivi), pour eviter que ce genre de recrutement absorbe tout le temps de l'equipe. Ouvert a un echange de 15 minutes cette semaine ?\n\n[Ton prenom]"
-    },
-    {
-      "entreprise": "ALTER EGO SAINT PAUL 1225",
-      "siren": "982670648",
-      "naf": "78.20Z",
-      "effectif": "01",
-      "declencheur": "UN ATTACHE COMMERCIAL ITINERANT SUD (H/F)",
-      "date_offre": "2026-12-30T12:07:37.943Z",
-      "lieu": "974 - SAINT-PIERRE",
-      "url_offre": "https://candidat.francetravail.fr/offres/recherche/detail/218BZCL",
-      "contact_probable": "dirigeant non identifie",
-      "linkedin_search_url": "https://www.google.com/search?q=%22ALTER%20EGO%20SAINT%20PAUL%201225%22%20export%20site%3Alinkedin.com/in",
-      "note_prospection": "Bonjour ,\n\nJ'ai vu que ALTER EGO SAINT PAUL 1225 recrute actuellement sur un poste lie a l'export (UN ATTACHE COMMERCIAL ITINERANT SUD (H/F)) — signe que votre developpement a l'international s'accelere.\n\nMio aide les PME francaises a structurer cette phase (conformite, volet commercial, suivi), pour eviter que ce genre de recrutement absorbe tout le temps de l'equipe. Ouvert a un echange de 15 minutes cette semaine ?\n\n[Ton prenom]"
-    },
-    {
-      "entreprise": "BODUO FRANCE",
-      "siren": "922255047",
-      "naf": "46.39B",
-      "effectif": "01",
-      "declencheur": "Commercial(e) développement B to B import-export (H/F)",
-      "date_offre": "2026-12-22T19:02:24.517Z",
-      "lieu": "94 - VITRY-SUR-SEINE",
-      "url_offre": "https://candidat.francetravail.fr/offres/recherche/detail/217XXSW",
-      "contact_probable": "JIAJIA CHEN (ZHU)",
-      "linkedin_search_url": "https://www.google.com/search?q=%22JIAJIA%20CHEN%20%28ZHU%29%22%20%22BODUO%20FRANCE%22%20site%3Alinkedin.com/in",
-      "note_prospection": "Bonjour JIAJIA,\n\nJ'ai vu que BODUO FRANCE recrute actuellement sur un poste lie a l'export (Commercial(e) développement B to B import-export (H/F)) — signe que votre developpement a l'international s'accelere.\n\nMio aide les PME francaises a structurer cette phase (conformite, volet commercial, suivi), pour eviter que ce genre de recrutement absorbe tout le temps de l'equipe. Ouvert a un echange de 15 minutes cette semaine ?\n\n[Ton prenom]"
-    }
-  ]
+  "leads": []
 }
